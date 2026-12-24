@@ -70,7 +70,7 @@ Add screenshots of your portfolio website here.
 **Daksh Mathur**
 
 - GitHub: [Daksh2005-cpu](https://github.com/Daksh2005-cpu)
-- Portfolio: [Live Demo](PASTE_YOUR_PORTFOLIO_LIVE_LINK_HERE)
+- Portfolio: [Live Demo]( https://daksh2005-cpu.github.io/my-portfolio/)
 
 ---
 

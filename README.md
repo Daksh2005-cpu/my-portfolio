@@ -40,9 +40,6 @@ A weather application that allows users to search for weather information and vi
 
 **Technologies:** HTML, CSS, JavaScript, Open-Meteo API
 
-## 📸 Screenshots
-
-Add screenshots of your portfolio website here.
 
 ## 🚀 How to Run the Project
 
